@@ -5,6 +5,11 @@
   var root = d.documentElement;
   window.__do = true;
   root.classList.add('js');
+  /* clean address bar: /index.html -> /, /portfolio.html -> /portfolio */
+  try {
+    var cp = location.pathname.replace(/\/index\.html$/, '/').replace(/\.html$/, '');
+    if (cp !== location.pathname && location.protocol.indexOf('http') === 0) history.replaceState(history.state, '', cp + location.search + location.hash);
+  } catch (e) {}
 
   /* ----- mobile menu ----- */
   var burger = d.querySelector('.burger');
