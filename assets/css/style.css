@@ -384,7 +384,8 @@ html.lb-open,html:has(.lb[open]){overflow:hidden}
 
 a,button,summary,label{-webkit-tap-highlight-color:transparent}
 @media (hover:none){.btn:active{opacity:.82}.filter:active,.vnav__b:active,.lb__btn:active{opacity:.7}.crow:active .crow__v,.ftr__list a:active,.link:active,.nav__a:active{color:var(--cocoa)}}
-.pcard__tag{font-family:var(--sans,Manrope),sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--cocoa)}
+.pcard__tag{font-family:var(--sans);font-size:12px;line-height:1.4;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--cocoa)}
+@media (max-width:700px){.pcard__tag{letter-spacing:.16em}}
 .pcard--wide{grid-column:1/-1;min-height:0}
 @media (min-width:621px){
   .pcard--wide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:calc(24px + 72px);align-items:start;padding-bottom:44px}
